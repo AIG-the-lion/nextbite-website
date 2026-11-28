@@ -1,0 +1,71 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Base cream background -->
+  <rect width="1024" height="1024" fill="#FDF6EC"/>
+
+  <!-- ===== Food doodle pattern, squared up ===== -->
+  <g opacity="0.10" stroke="#5FC9C0" stroke-width="7" fill="none">
+    <path d="M 90 130 Q 90 165 130 165 Q 170 165 170 130" stroke-linecap="round"/>
+    <line x1="82" y1="130" x2="178" y2="130" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.11" stroke="#FFAD91" stroke-width="7" stroke-linecap="round">
+    <line x1="850" y1="95" x2="905" y2="220" transform="rotate(10 878 158)"/>
+    <line x1="878" y1="95" x2="933" y2="220" transform="rotate(10 906 158)"/>
+  </g>
+  <!-- burger top middle -->
+  <g opacity="0.10" stroke="#FFAD91" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M 470 90 Q 470 60 520 60 Q 570 60 570 90 Z"/>
+    <line x1="466" y1="108" x2="574" y2="108"/>
+    <path d="M 470 122 Q 520 132 570 122" stroke-dasharray="4 10"/>
+    <line x1="460" y1="140" x2="580" y2="140"/>
+  </g>
+  <!-- coffee cup + steam bottom left -->
+  <g opacity="0.11" stroke="#5FC9C0" stroke-width="7" fill="none">
+    <rect x="110" y="760" width="95" height="105" rx="14"/>
+    <path d="M 205 785 Q 245 785 245 815 Q 245 845 205 838"/>
+  </g>
+  <g opacity="0.10" stroke="#5FC9C0" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M 135 745 Q 150 715 135 685"/>
+    <path d="M 175 745 Q 190 715 175 685"/>
+  </g>
+  <!-- ice cream cone bottom right -->
+  <g opacity="0.10" stroke="#FFAD91" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(760,720)">
+    <path d="M 0 0 Q 0 -32 28 -32 Q 56 -32 56 0 Q 56 26 28 32 Q 0 26 0 0 Z"/>
+    <path d="M 14 32 L 28 90 L 42 32 Z"/>
+  </g>
+  <!-- sushi center-ish, kept clear of icon center -->
+  <g opacity="0.09" stroke="#FFAD91" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-6 130 500)">
+    <path d="M 90 515 Q 90 480 145 480 Q 200 480 200 515 Q 200 538 145 538 Q 90 538 90 515 Z"/>
+    <ellipse cx="145" cy="472" rx="34" ry="13"/>
+  </g>
+
+  <!-- ===== ICON SHAPE: chubby teal N ===== -->
+  <g>
+    <!-- Extra-chubby N strokes -->
+    <g fill="none" stroke="#5FC9C0" stroke-width="170" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 330 770 L 330 280 L 694 770 L 694 280"/>
+    </g>
+
+    <!-- Bite taken directly out of the top-right corner tip -->
+    <circle cx="760" cy="235" r="165" fill="#FDF6EC"/>
+
+    <!-- scalloped munch/teeth-mark notches, centered directly on the bite circle's edge -->
+    <g fill="#FDF6EC">
+      <circle cx="618" cy="271" r="42"/>
+      <circle cx="643" cy="322" r="40"/>
+      <circle cx="681" cy="360" r="38"/>
+      <circle cx="596" cy="215" r="40"/>
+      <circle cx="726" cy="381" r="36"/>
+    </g>
+
+    <!-- munch / crumb particles flying off the bite -->
+    <g fill="#5FC9C0">
+      <circle cx="905" cy="150" r="24"/>
+      <circle cx="950" cy="225" r="15"/>
+      <circle cx="895" cy="260" r="18"/>
+      <circle cx="935" cy="100" r="12"/>
+      <ellipse cx="875" cy="80" rx="17" ry="11" transform="rotate(25 875 80)"/>
+    </g>
+  </g>
+
+</svg>
