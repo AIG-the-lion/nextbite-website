@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aig-the-lion.github.io/nextbite-website/sitemap.xml
