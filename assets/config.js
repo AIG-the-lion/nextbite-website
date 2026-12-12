@@ -1,2 +1,2 @@
 /* Set only verified public destinations. */
-window.NEXTBITE_CONFIG = Object.freeze({supportEmail: null, appStoreURL: null});
+window.NEXTBITE_CONFIG = Object.freeze({supportEmail: "nextbite.official.support@gmail.com", appStoreURL: null});
